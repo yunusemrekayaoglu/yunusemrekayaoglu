@@ -2,7 +2,7 @@
 
 **Data Engineer** — Lakehouse & ETL/ELT Specialist · MSc Student @ Karadeniz Technical University
 
-```bash
+```bash 
 $ whoami
 Data Engineer @ Hangikredi — 2+ years building production ETL/ELT pipelines
 
