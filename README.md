@@ -26,8 +26,7 @@ Data governance & quality with OpenMetadata
 
 | Role | Company | Period |
 |---|---|---|
-| Data Engineer | Hangikredi | Jan 2025 – Present |
-| Data Engineering Intern | Hangikredi | Jul 2024 – Jan 2025 |
+| Data Engineer | Hangikredi | Jul 2024 – Present |
 | Data Scientist Intern | Karadeniz Technical University | Jul 2023 – Aug 2023 |
 
 ### Featured Projects
